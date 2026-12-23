@@ -1,0 +1,61 @@
+import React from 'react';
+import {
+  Wallet,
+  Building2,
+  Users,
+  Layers,
+  HeartHandshake,
+  ShieldCheck,
+  Rocket,
+  Briefcase,
+  TrendingUp,
+  Globe,
+  Calculator,
+  UserCheck,
+  Scale,
+  Newspaper,
+  BookOpen,
+  FileText,
+  HelpCircle,
+  Sparkles,
+  CheckCircle2,
+  Lock,
+  ArrowRight,
+  Clock,
+  BarChart3,
+  Bot,
+  FileCheck,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  Wallet,
+  Building2,
+  Users,
+  Layers,
+  HeartHandshake,
+  ShieldCheck,
+  Rocket,
+  Briefcase,
+  TrendingUp,
+  Globe,
+  Calculator,
+  UserCheck,
+  Scale,
+  Newspaper,
+  BookOpen,
+  FileText,
+  HelpCircle,
+  Sparkles,
+  CheckCircle2,
+  Lock,
+  ArrowRight,
+  Clock,
+  BarChart3,
+  Bot,
+  FileCheck,
+};
+
+export default function Icon({ name, className = 'w-5 h-5', strokeWidth = 1.9 }) {
+  const LucideComponent = ICON_MAP[name] || Globe;
+  return <LucideComponent className={className} strokeWidth={strokeWidth} aria-hidden="true" />;
+}
